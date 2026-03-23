@@ -1,0 +1,727 @@
+fileFormatVersion: 2
+guid: d849c5aa65f55384997aa0587eb48dba
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Setti,gs_Button
+      rect:
+        serializedVersion: 2
+        x: 3086
+        y: 2533
+        width: 190
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6531fac97d4a1442b40ca2d3a54cbc7
+      internalID: 2083937278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blank_Button
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 2184
+        width: 190
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9fad5cb11d6bca43ad25e854fbae09b
+      internalID: -1602077029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play_Button
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1879
+        width: 190
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 916201d39ebbc104c9e4d1d96e335ab1
+      internalID: -1061126458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play_Button2
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1879
+        width: 190
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0090cdd0fa53bf14bba423cfa352d909
+      internalID: -586110270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Button_48
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1872
+        width: 187
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9caeb96b812fe7b41abfe393ce8c35dd
+      internalID: 3419940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Home_Button
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 1880
+        width: 190
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e9cf7038e402714690e0ef51ea745ce
+      internalID: 75648976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Button_65
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 1661
+        width: 190
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32b8840439bb0bf4c8ae7f287f29335b
+      internalID: -1108709025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Help_Button
+      rect:
+        serializedVersion: 2
+        x: 2145
+        y: 1654
+        width: 187
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d82b074edca49347b1799e40b728f56
+      internalID: 744843389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quit_Button
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 1443
+        width: 190
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77f49be3a16b7614b9cdf1fb07dda83e
+      internalID: 1695801598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Button_109
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1001
+        width: 187
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d42bc54a418664c9566b11c0caf719
+      internalID: -327037726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trash_Button
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1001
+        width: 187
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50fd60f4da4a16b478e909dcedef9557
+      internalID: -161053983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Button_125
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 783
+        width: 187
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e59ed4cb0d98404da16f9bdd3f62e2e
+      internalID: 977573659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_Button
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 789
+        width: 190
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d1474edcaba56942ad4c583f105280c
+      internalID: -1484813879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_Button_2
+      rect:
+        serializedVersion: 2
+        x: 2755
+        y: 788
+        width: 190
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22c603da77c2df547b1f8069826951dd
+      internalID: 52240366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Button_141
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 565
+        width: 187
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dbd9b984e87a264f945533cd9bed4f7
+      internalID: 1344223983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Button_144
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 565
+        width: 187
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19db3258450ba524a86a4042a22f36f4
+      internalID: 81206361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People_Button
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1224
+        width: 190
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7043c9597d011c04d964d82f82cd7b37
+      internalID: 1633958821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Large_Button
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 2418
+        width: 432
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f4a2109b6d03f40bee8a23be494861
+      internalID: 1780953217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 241cbd8c1f5c2004ba6ec39b5e434735
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Blank_Button: -1602077029
+      Button_1: 2005639103
+      Button_10: 1758729577
+      Button_100: -1094177213
+      Button_101: 205403985
+      Button_102: -668752351
+      Button_103: -1870054504
+      Button_104: -76336141
+      Button_105: -1729362933
+      Button_106: -1367261587
+      Button_107: 1339442477
+      Button_108: -1946097794
+      Button_109: -327037726
+      Button_11: -1716886387
+      Button_110: 1688831223
+      Button_111: -508925211
+      Button_112: 442802580
+      Button_114: 1631360322
+      Button_115: 830916133
+      Button_116: 1389967458
+      Button_117: -2018371938
+      Button_118: -1541515658
+      Button_119: -125149755
+      Button_12: -1493473004
+      Button_120: 861268359
+      Button_121: 1169560568
+      Button_122: 1352336055
+      Button_123: -303591758
+      Button_124: 1319715558
+      Button_125: 977573659
+      Button_126: 830277125
+      Button_127: 1945917104
+      Button_128: 679489031
+      Button_129: 1945621760
+      Button_13: -89749306
+      Button_130: 3701971
+      Button_131: 3269325
+      Button_132: 1886880426
+      Button_134: 1191139273
+      Button_135: 444911957
+      Button_137: 1590998525
+      Button_138: -341080592
+      Button_139: -244592575
+      Button_14: 1509079556
+      Button_140: -1737341321
+      Button_141: 1344223983
+      Button_142: 707012891
+      Button_143: -1349818565
+      Button_144: 81206361
+      Button_145: 1165249481
+      Button_146: -626961351
+      Button_147: -1190516866
+      Button_148: 69570766
+      Button_149: -522654153
+      Button_15: -1628302809
+      Button_150: -1093383636
+      Button_151: -433910966
+      Button_152: 555114828
+      Button_153: -1916773517
+      Button_154: 1065742123
+      Button_155: -1383970947
+      Button_156: -1707529258
+      Button_157: -1808565894
+      Button_158: 2080562827
+      Button_159: -384171773
+      Button_16: 376975053
+      Button_160: -827629886
+      Button_161: 604667561
+      Button_162: 1870866405
+      Button_163: 1034487739
+      Button_164: 435933841
+      Button_165: 1165464983
+      Button_166: 1191364775
+      Button_167: 811123432
+      Button_168: 1020860715
+      Button_169: 1595990898
+      Button_17: 1839311389
+      Button_170: -2074229675
+      Button_171: 178559343
+      Button_172: 1007053962
+      Button_173: -1908926914
+      Button_174: -871427580
+      Button_175: 1443581288
+      Button_176: 1812543735
+      Button_177: -620407301
+      Button_178: 1656864451
+      Button_179: -1485366408
+      Button_18: 750902080
+      Button_180: -470369265
+      Button_181: -634726548
+      Button_182: 2101864195
+      Button_183: -284855405
+      Button_184: -661154745
+      Button_185: -216842680
+      Button_19: -442877925
+      Button_20: -313127593
+      Button_21: -486341067
+      Button_22: 1850436341
+      Button_25: -173103767
+      Button_26: -2030514370
+      Button_27: -534138052
+      Button_28: 206690595
+      Button_29: -1876722233
+      Button_3: -222610994
+      Button_30: -497940233
+      Button_31: 1444437057
+      Button_32: -1460069945
+      Button_34: -756440569
+      Button_35: 1462972406
+      Button_36: 1043190263
+      Button_37: 2062917779
+      Button_38: 1529734611
+      Button_39: -198719176
+      Button_4: -264417991
+      Button_40: -316434857
+      Button_41: 715926918
+      Button_42: 208775335
+      Button_43: -639215676
+      Button_44: 1065584583
+      Button_47: 362622155
+      Button_48: 3419940
+      Button_5: -792507443
+      Button_50: -1575014630
+      Button_51: 867533444
+      Button_52: 2121001826
+      Button_53: -1192464945
+      Button_54: -126822803
+      Button_55: 1389599775
+      Button_56: 663407433
+      Button_57: -2073032827
+      Button_58: -246638846
+      Button_59: -1801515451
+      Button_6: 1625810424
+      Button_60: 1004030198
+      Button_61: -1487059119
+      Button_62: -1078394914
+      Button_63: 2037601449
+      Button_64: -1489648508
+      Button_65: -1108709025
+      Button_66: 624494154
+      Button_67: -2011459586
+      Button_68: 1516603102
+      Button_7: -1035470378
+      Button_70: -679612464
+      Button_71: -903050901
+      Button_72: -1498017066
+      Button_73: 1726978797
+      Button_74: -647265397
+      Button_75: -1019070605
+      Button_76: -1955234651
+      Button_77: 19776134
+      Button_78: -1472448705
+      Button_79: 1767747409
+      Button_8: -127034791
+      Button_80: -669418173
+      Button_81: 2020061466
+      Button_82: 247810632
+      Button_83: 2034876289
+      Button_84: 975647338
+      Button_86: -2030078087
+      Button_87: 1192338686
+      Button_88: -2096304939
+      Button_89: -1917888288
+      Button_9: -311822725
+      Button_90: 1344792380
+      Button_91: -1200838900
+      Button_92: -845727309
+      Button_93: -837538751
+      Button_94: 1805005744
+      Button_95: -451156055
+      Button_96: 1083649045
+      Button_97: -1142681500
+      Button_98: 803221141
+      Button_99: -931573805
+      Help_Button: 744843389
+      Home_Button: 75648976
+      Large_Button: 1780953217
+      People_Button: 1633958821
+      Play_Button: -1061126458
+      Play_Button2: -586110270
+      Quit_Button: 1695801598
+      Setti,gs_Button: 2083937278
+      Sound_Button: -1484813879
+      Sound_Button_2: 52240366
+      Trash_Button: -161053983
+      X_Button: -1062757352
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

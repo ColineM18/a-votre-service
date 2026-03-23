@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c3baf843517e40478b817d368009182, type: 3}
+  m_Name: DishData
+  m_EditorClassIdentifier: Assembly-CSharp::DishDatabase
+  emptyPlate: {fileID: 21300000, guid: 48ce36f0f3231a246b1a79f27a5a8e1f, type: 3}
+  emptyBowl: {fileID: 21300000, guid: 4879be721c3ec774e9fca0fdebfede86, type: 3}
+  dishData:
+  - ID: Salmon
+    food: {fileID: 21300000, guid: eb55adece94203d47a378cc08c32e2d9, type: 3}
+    dish: {fileID: 21300000, guid: 06a38d0f87195654caff20092e2574ee, type: 3}
+    plateType: 1
+    dessert: 0
+  - ID: Macaroni
+    food: {fileID: 21300000, guid: a8048055d4fc6da4db3eaf2c5a5d8cc2, type: 3}
+    dish: {fileID: 21300000, guid: 61e717cb87dc8824e9ff43722128213b, type: 3}
+    plateType: 0
+    dessert: 0
+  - ID: Omelet
+    food: {fileID: 21300000, guid: e6891e8b4669f45448b6db8428a2ad70, type: 3}
+    dish: {fileID: 21300000, guid: b6455836346f8d44a946b6806c983655, type: 3}
+    plateType: 1
+    dessert: 0
+  - ID: Sandwich
+    food: {fileID: 21300000, guid: a50a71f7d78edf04c9039321114e07ba, type: 3}
+    dish: {fileID: 21300000, guid: 7c1b36957646ce44f896d2e55c8991f2, type: 3}
+    plateType: 0
+    dessert: 0
+  - ID: Taco
+    food: {fileID: 21300000, guid: c34ecc62b6bfa4549a2cc6bf77f64af0, type: 3}
+    dish: {fileID: 21300000, guid: c92ab2db02b273b428ce98df86e40021, type: 3}
+    plateType: 1
+    dessert: 0
+  - ID: Pizza
+    food: {fileID: 21300000, guid: 653f6e19124210249857d624098cf31c, type: 3}
+    dish: {fileID: 21300000, guid: 6ae055563bb31d440af0fd13c0cc4527, type: 3}
+    plateType: 1
+    dessert: 0
+  - ID: Burger
+    food: {fileID: 21300000, guid: 0e4389ad55fa5c449ad7f3e84f2247bf, type: 3}
+    dish: {fileID: 21300000, guid: fdf418e236591f6498f81abf7322c601, type: 3}
+    plateType: 1
+    dessert: 0
+  - ID: Cheesecake
+    food: {fileID: 21300000, guid: 0463dd2193adbab4eb1fde6cc7848507, type: 3}
+    dish: {fileID: 21300000, guid: 09efd6a0bc964404daefd99cb53e2969, type: 3}
+    plateType: 1
+    dessert: 1
+  - ID: Chocolate cake
+    food: {fileID: 21300000, guid: c151ba09b78d5da4c9617818ac49eaa2, type: 3}
+    dish: {fileID: 21300000, guid: 04e023bb20909334ab35e526f71ff440, type: 3}
+    plateType: 1
+    dessert: 1
+  - ID: IceCream
+    food: {fileID: 21300000, guid: 8d49f485eae6a494aa98675ca3855c88, type: 3}
+    dish: {fileID: 21300000, guid: 71a106b05f7d37e4995d28a3600042e9, type: 3}
+    plateType: 0
+    dessert: 1
+  - ID: Pudding
+    food: {fileID: 21300000, guid: dcea05e013a881f4ea41009d983d62dd, type: 3}
+    dish: {fileID: 21300000, guid: 032c0523c8687b34e9a1efd1087b9a0a, type: 3}
+    plateType: 1
+    dessert: 1
